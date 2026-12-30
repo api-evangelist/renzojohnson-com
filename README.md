@@ -64,5 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BigQuery MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://renzojohnson.com/
+BigQuery MCP is a free, MIT-licensed Model Context Protocol server built by Renzo Johnson, a full-stack software developer in Orlando, Florida. It lets AI agents such as VS Code Copilot, Claude Code, Cursor, OpenAI Codex, Gemini, Windsurf, Continue.dev and Cline list Google BigQuery datasets and tables, read table schemas, and run read-only SQL SELECT queries guarded by a configurable bytes-scanned limit and dry-run cost estimates. It runs locally over stdio using the user's own Google credentials and ships as a VS Code / Open VSX extension and as the npm package @renzo.johnson/bigquery-mcp, listed in the official MCP Registry as com.renzojohnson/bigquery-mcp.
+
+**Areas:** Company · MCP · Model Context Protocol · BigQuery · Google Cloud · SQL · AI Agents · Data Warehouse · Developer Tools · Open Source
+
+## BigQuery MCP on APIs.io
+
+Everything profiled for BigQuery MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/renzojohnson-com/](https://apis.io/providers/renzojohnson-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [BigQuery MCP Server](https://apis.io/apis/renzojohnson-com/bigquery-mcp/) — Local stdio Model Context Protocol server, published on npm as @renzo.johnson/bigquery-mcp (run with npx -y @renzo.johnson/bigquery-mcp). It uses the user's…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [BigQuery MCP Authentication](https://apis.io/security/renzojohnson-com/renzojohnson-com-authentication/)
+- [BigQuery MCP Domain Security](https://apis.io/security/renzojohnson-com/renzojohnson-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [BigQuery MCP Plans Pricing](https://apis.io/plans/renzojohnson-com/renzojohnson-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [BigQuery MCP Rate Limits](https://apis.io/rate-limits/renzojohnson-com/renzojohnson-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://renzojohnson.com/contributions/bigquery-mcp)
+- [Documentation](https://renzojohnson.com/docs)
+- [Support](https://renzojohnson.com/contact)
+- [Changelog](https://renzojohnson.com/changelog)
+- [Terms of service](https://renzojohnson.com/terms-and-conditions)
+- [Privacy policy](https://renzojohnson.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 24.4** — emerging · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 32.3 |
+
+**Agent readiness 8.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 21.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/renzojohnson-com/](https://apis.io/providers/renzojohnson-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BigQuery MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/renzojohnson-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
